@@ -1,0 +1,30 @@
+:root { --verde: #17643b; --fundo: #f6f4ee; --texto: #1f2a24; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--fundo); color: var(--texto); font: 1.05rem/1.6 system-ui, sans-serif; }
+header { background: var(--verde); color: #fff; text-align: center; padding: 4rem 1rem; }
+h1 { font-size: clamp(2rem, 7vw, 4rem); margin: 0; line-height: 1.1; }
+nav { position: sticky; top: 0; z-index: 2; display: flex; justify-content: center; flex-wrap: wrap; gap: .5rem; padding: .7rem; background: #fff; box-shadow: 0 2px 8px #0002; }
+nav a { padding: .3rem .9rem; border-radius: 99px; color: var(--verde); font-weight: 700; text-decoration: none; }
+nav a.ativo, nav a:hover { background: var(--verde); color: #fff; }
+main { max-width: 1000px; margin: auto; padding: 1rem; }
+.ano { border-left: 4px solid var(--verde); padding: 1rem 0 3rem 1.2rem; scroll-margin-top: 4.5rem; }
+.ano h2 span { display: block; font-size: 2.5rem; color: var(--verde); }
+.js .ano { opacity: 0; transform: translateY(30px); transition: .6s; }
+.js .ano.visivel { opacity: 1; transform: none; }
+.capa, figure img, video { display: block; width: 100%; border-radius: 10px; }
+.galeria { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1rem; }
+figure { margin: 0; }
+.abrir { border: 0; padding: 0; background: none; width: 100%; cursor: zoom-in; }
+figure img { aspect-ratio: 1; object-fit: cover; transition: transform .3s; }
+.abrir:hover img { transform: scale(1.03); }
+video { aspect-ratio: 3 / 4; background: #000; }
+.breve { font-style: italic; }
+dialog { border: 0; border-radius: 12px; max-width: 94vw; text-align: center; }
+dialog::backdrop { background: #000d; }
+dialog img { max-width: 100%; max-height: 70vh; }
+dialog button { margin: .2rem; padding: .5rem 1rem; }
+footer { text-align: center; padding: 2rem 1rem; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .js .ano { opacity: 1; transform: none; transition: none; } }
+.cartoes { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .6rem; }
+.cartoes li { background: #fff; border: 2px solid var(--verde); border-radius: 10px; padding: .5rem 1rem; font-weight: 600; }
